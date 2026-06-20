@@ -10306,17 +10306,17 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]\
       ]],\
       ["http-proxy-middleware", [\
-        ["npm:2.0.6", {\
-          "packageLocation": "./.yarn/cache/http-proxy-middleware-npm-2.0.6-3bb17658ee-2ee85bc878.zip/node_modules/http-proxy-middleware/",\
+        ["npm:2.0.10", {\
+          "packageLocation": "./.yarn/cache/http-proxy-middleware-npm-2.0.10-2b15026740-94dd3289f8.zip/node_modules/http-proxy-middleware/",\
           "packageDependencies": [\
-            ["http-proxy-middleware", "npm:2.0.6"]\
+            ["http-proxy-middleware", "npm:2.0.10"]\
           ],\
           "linkType": "SOFT"\
         }],\
-        ["virtual:e44aea5da7216cef6159cb659612d4dc3f267899e14f14a063f5b4dcfb090e6340e8ea758a99799e6d687b1d3c301b76af86d26f22b9db348bc51e285d152ef5#npm:2.0.6", {\
-          "packageLocation": "./.yarn/__virtual__/http-proxy-middleware-virtual-74f6d63acd/0/cache/http-proxy-middleware-npm-2.0.6-3bb17658ee-2ee85bc878.zip/node_modules/http-proxy-middleware/",\
+        ["virtual:e44aea5da7216cef6159cb659612d4dc3f267899e14f14a063f5b4dcfb090e6340e8ea758a99799e6d687b1d3c301b76af86d26f22b9db348bc51e285d152ef5#npm:2.0.10", {\
+          "packageLocation": "./.yarn/__virtual__/http-proxy-middleware-virtual-895155b287/0/cache/http-proxy-middleware-npm-2.0.10-2b15026740-94dd3289f8.zip/node_modules/http-proxy-middleware/",\
           "packageDependencies": [\
-            ["http-proxy-middleware", "virtual:e44aea5da7216cef6159cb659612d4dc3f267899e14f14a063f5b4dcfb090e6340e8ea758a99799e6d687b1d3c301b76af86d26f22b9db348bc51e285d152ef5#npm:2.0.6"],\
+            ["http-proxy-middleware", "virtual:e44aea5da7216cef6159cb659612d4dc3f267899e14f14a063f5b4dcfb090e6340e8ea758a99799e6d687b1d3c301b76af86d26f22b9db348bc51e285d152ef5#npm:2.0.10"],\
             ["@types/express", "npm:4.17.13"],\
             ["@types/http-proxy", "npm:1.17.9"],\
             ["http-proxy", "npm:1.18.1"],\
@@ -14446,7 +14446,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["express", "npm:4.18.1"],\
             ["graceful-fs", "npm:4.2.10"],\
             ["html-entities", "npm:2.3.3"],\
-            ["http-proxy-middleware", "virtual:e44aea5da7216cef6159cb659612d4dc3f267899e14f14a063f5b4dcfb090e6340e8ea758a99799e6d687b1d3c301b76af86d26f22b9db348bc51e285d152ef5#npm:2.0.6"],\
+            ["http-proxy-middleware", "virtual:e44aea5da7216cef6159cb659612d4dc3f267899e14f14a063f5b4dcfb090e6340e8ea758a99799e6d687b1d3c301b76af86d26f22b9db348bc51e285d152ef5#npm:2.0.10"],\
             ["ipaddr.js", "npm:2.0.1"],\
             ["open", "npm:8.4.0"],\
             ["p-retry", "npm:4.6.2"],\
