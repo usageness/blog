@@ -323,7 +323,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@babel/core", "npm:7.18.13"],\
             ["@babel/helper-validator-option", "npm:7.18.6"],\
             ["@types/babel__core", null],\
-            ["browserslist", "npm:4.21.3"],\
+            ["browserslist", "npm:4.28.8"],\
             ["semver", "npm:6.3.0"]\
           ],\
           "packagePeers": [\
@@ -340,7 +340,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@babel/core", "npm:7.22.9"],\
             ["@babel/helper-validator-option", "npm:7.22.5"],\
             ["@types/babel__core", null],\
-            ["browserslist", "npm:4.21.9"],\
+            ["browserslist", "npm:4.28.8"],\
             ["lru-cache", "npm:5.1.1"],\
             ["semver", "npm:6.3.1"]\
           ],\
@@ -7110,6 +7110,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["baseline-browser-mapping", [\
+        ["npm:2.11.20", {\
+          "packageLocation": "./.yarn/cache/baseline-browser-mapping-npm-2.11.20-7bd5070fa1-57304eb3e4.zip/node_modules/baseline-browser-mapping/",\
+          "packageDependencies": [\
+            ["baseline-browser-mapping", "npm:2.11.20"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["batch", [\
         ["npm:0.6.1", {\
           "packageLocation": "./.yarn/cache/batch-npm-0.6.1-70e2e81169-61f9934c73.zip/node_modules/batch/",\
@@ -7252,25 +7261,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]\
       ]],\
       ["browserslist", [\
-        ["npm:4.21.3", {\
-          "packageLocation": "./.yarn/cache/browserslist-npm-4.21.3-7dabe86a57-ff512a7bcc.zip/node_modules/browserslist/",\
+        ["npm:4.28.8", {\
+          "packageLocation": "./.yarn/cache/browserslist-npm-4.28.8-95f9f58626-cf6e9dd104.zip/node_modules/browserslist/",\
           "packageDependencies": [\
-            ["browserslist", "npm:4.21.3"],\
-            ["caniuse-lite", "npm:1.0.30001384"],\
-            ["electron-to-chromium", "npm:1.4.233"],\
-            ["node-releases", "npm:2.0.6"],\
-            ["update-browserslist-db", "virtual:7dabe86a57e66f38602a3318a9a679c09cef5315077ee4afa3dbf7e16ac6eadfd7834360e07fea78c56290801aa035a0803a3e03041c77287c222df384f2a179#npm:1.0.5"]\
-          ],\
-          "linkType": "HARD"\
-        }],\
-        ["npm:4.21.9", {\
-          "packageLocation": "./.yarn/cache/browserslist-npm-4.21.9-f6128308c1-80d3820584.zip/node_modules/browserslist/",\
-          "packageDependencies": [\
-            ["browserslist", "npm:4.21.9"],\
-            ["caniuse-lite", "npm:1.0.30001517"],\
-            ["electron-to-chromium", "npm:1.4.471"],\
-            ["node-releases", "npm:2.0.13"],\
-            ["update-browserslist-db", "virtual:f6128308c12e2b37fe427262226a88e213eb66128b3445db14a7af8a6dafb815a9c4562e232b574e216fb796ee19313d71844b195e41ad82170480289a6b575c#npm:1.0.11"]\
+            ["browserslist", "npm:4.28.8"],\
+            ["baseline-browser-mapping", "npm:2.11.20"],\
+            ["caniuse-lite", "npm:1.0.30001810"],\
+            ["electron-to-chromium", "npm:1.5.420"],\
+            ["node-releases", "npm:2.0.54"],\
+            ["update-browserslist-db", "virtual:95f9f58626b262dac1adc8cb7d943dcb00411315fc304f34ffd5bf6e813870e1cc11ff4d3ae5d15ad953f880d2f3b63ee25ef93e7f98fcc5768d15cc491c6ece#npm:1.3.2"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -7412,17 +7411,17 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]\
       ]],\
       ["caniuse-lite", [\
-        ["npm:1.0.30001384", {\
-          "packageLocation": "./.yarn/cache/caniuse-lite-npm-1.0.30001384-0de004e966-396f3fc705.zip/node_modules/caniuse-lite/",\
-          "packageDependencies": [\
-            ["caniuse-lite", "npm:1.0.30001384"]\
-          ],\
-          "linkType": "HARD"\
-        }],\
         ["npm:1.0.30001517", {\
           "packageLocation": "./.yarn/cache/caniuse-lite-npm-1.0.30001517-43126c8553-e4e87436ae.zip/node_modules/caniuse-lite/",\
           "packageDependencies": [\
             ["caniuse-lite", "npm:1.0.30001517"]\
+          ],\
+          "linkType": "HARD"\
+        }],\
+        ["npm:1.0.30001810", {\
+          "packageLocation": "./.yarn/cache/caniuse-lite-npm-1.0.30001810-8ded52f6d7-4ff2dae8df.zip/node_modules/caniuse-lite/",\
+          "packageDependencies": [\
+            ["caniuse-lite", "npm:1.0.30001810"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -7893,7 +7892,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/core-js-compat-npm-3.25.0-b3d7ae1de5-a40e072a67.zip/node_modules/core-js-compat/",\
           "packageDependencies": [\
             ["core-js-compat", "npm:3.25.0"],\
-            ["browserslist", "npm:4.21.3"],\
+            ["browserslist", "npm:4.28.8"],\
             ["semver", "npm:7.0.0"]\
           ],\
           "linkType": "HARD"\
@@ -7902,7 +7901,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/core-js-compat-npm-3.31.1-78e60e3eeb-9a16d69926.zip/node_modules/core-js-compat/",\
           "packageDependencies": [\
             ["core-js-compat", "npm:3.31.1"],\
-            ["browserslist", "npm:4.21.9"]\
+            ["browserslist", "npm:4.28.8"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -8341,17 +8340,10 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]\
       ]],\
       ["electron-to-chromium", [\
-        ["npm:1.4.233", {\
-          "packageLocation": "./.yarn/cache/electron-to-chromium-npm-1.4.233-40c8878c76-5cf2bdad13.zip/node_modules/electron-to-chromium/",\
+        ["npm:1.5.420", {\
+          "packageLocation": "./.yarn/cache/electron-to-chromium-npm-1.5.420-97a9f6fc38-95e7380d63.zip/node_modules/electron-to-chromium/",\
           "packageDependencies": [\
-            ["electron-to-chromium", "npm:1.4.233"]\
-          ],\
-          "linkType": "HARD"\
-        }],\
-        ["npm:1.4.471", {\
-          "packageLocation": "./.yarn/cache/electron-to-chromium-npm-1.4.471-acfac54a35-c62ac1f2e9.zip/node_modules/electron-to-chromium/",\
-          "packageDependencies": [\
-            ["electron-to-chromium", "npm:1.4.471"]\
+            ["electron-to-chromium", "npm:1.5.420"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -8801,10 +8793,10 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]\
       ]],\
       ["escalade", [\
-        ["npm:3.1.1", {\
-          "packageLocation": "./.yarn/cache/escalade-npm-3.1.1-e02da076aa-a3e2a99f07.zip/node_modules/escalade/",\
+        ["npm:3.2.0", {\
+          "packageLocation": "./.yarn/cache/escalade-npm-3.2.0-19b50dd48f-47b029c83d.zip/node_modules/escalade/",\
           "packageDependencies": [\
-            ["escalade", "npm:3.1.1"]\
+            ["escalade", "npm:3.2.0"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -11722,17 +11714,10 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]\
       ]],\
       ["node-releases", [\
-        ["npm:2.0.13", {\
-          "packageLocation": "./.yarn/cache/node-releases-npm-2.0.13-1f2e177887-17ec8f315d.zip/node_modules/node-releases/",\
+        ["npm:2.0.54", {\
+          "packageLocation": "./.yarn/cache/node-releases-npm-2.0.54-bb06fd5c78-34dd32cb48.zip/node_modules/node-releases/",\
           "packageDependencies": [\
-            ["node-releases", "npm:2.0.13"]\
-          ],\
-          "linkType": "HARD"\
-        }],\
-        ["npm:2.0.6", {\
-          "packageLocation": "./.yarn/cache/node-releases-npm-2.0.6-8accb3fefb-e86a926dc9.zip/node_modules/node-releases/",\
-          "packageDependencies": [\
-            ["node-releases", "npm:2.0.6"]\
+            ["node-releases", "npm:2.0.54"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -12201,6 +12186,13 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/picocolors-npm-1.0.0-d81e0b1927-a2e8092dd8.zip/node_modules/picocolors/",\
           "packageDependencies": [\
             ["picocolors", "npm:1.0.0"]\
+          ],\
+          "linkType": "HARD"\
+        }],\
+        ["npm:1.1.1", {\
+          "packageLocation": "./.yarn/cache/picocolors-npm-1.1.1-4fede47cf1-e1cf46bf84.zip/node_modules/picocolors/",\
+          "packageDependencies": [\
+            ["picocolors", "npm:1.1.1"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -14171,43 +14163,21 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]\
       ]],\
       ["update-browserslist-db", [\
-        ["npm:1.0.11", {\
-          "packageLocation": "./.yarn/cache/update-browserslist-db-npm-1.0.11-2c8e64258f-b98327518f.zip/node_modules/update-browserslist-db/",\
+        ["npm:1.3.2", {\
+          "packageLocation": "./.yarn/cache/update-browserslist-db-npm-1.3.2-2e0fa362e5-68b13d54c6.zip/node_modules/update-browserslist-db/",\
           "packageDependencies": [\
-            ["update-browserslist-db", "npm:1.0.11"]\
+            ["update-browserslist-db", "npm:1.3.2"]\
           ],\
           "linkType": "SOFT"\
         }],\
-        ["npm:1.0.5", {\
-          "packageLocation": "./.yarn/cache/update-browserslist-db-npm-1.0.5-09efe8a0df-7e425fe5db.zip/node_modules/update-browserslist-db/",\
+        ["virtual:95f9f58626b262dac1adc8cb7d943dcb00411315fc304f34ffd5bf6e813870e1cc11ff4d3ae5d15ad953f880d2f3b63ee25ef93e7f98fcc5768d15cc491c6ece#npm:1.3.2", {\
+          "packageLocation": "./.yarn/__virtual__/update-browserslist-db-virtual-de9922e5fd/0/cache/update-browserslist-db-npm-1.3.2-2e0fa362e5-68b13d54c6.zip/node_modules/update-browserslist-db/",\
           "packageDependencies": [\
-            ["update-browserslist-db", "npm:1.0.5"]\
-          ],\
-          "linkType": "SOFT"\
-        }],\
-        ["virtual:7dabe86a57e66f38602a3318a9a679c09cef5315077ee4afa3dbf7e16ac6eadfd7834360e07fea78c56290801aa035a0803a3e03041c77287c222df384f2a179#npm:1.0.5", {\
-          "packageLocation": "./.yarn/__virtual__/update-browserslist-db-virtual-ef16b91961/0/cache/update-browserslist-db-npm-1.0.5-09efe8a0df-7e425fe5db.zip/node_modules/update-browserslist-db/",\
-          "packageDependencies": [\
-            ["update-browserslist-db", "virtual:7dabe86a57e66f38602a3318a9a679c09cef5315077ee4afa3dbf7e16ac6eadfd7834360e07fea78c56290801aa035a0803a3e03041c77287c222df384f2a179#npm:1.0.5"],\
+            ["update-browserslist-db", "virtual:95f9f58626b262dac1adc8cb7d943dcb00411315fc304f34ffd5bf6e813870e1cc11ff4d3ae5d15ad953f880d2f3b63ee25ef93e7f98fcc5768d15cc491c6ece#npm:1.3.2"],\
             ["@types/browserslist", null],\
-            ["browserslist", "npm:4.21.3"],\
-            ["escalade", "npm:3.1.1"],\
-            ["picocolors", "npm:1.0.0"]\
-          ],\
-          "packagePeers": [\
-            "@types/browserslist",\
-            "browserslist"\
-          ],\
-          "linkType": "HARD"\
-        }],\
-        ["virtual:f6128308c12e2b37fe427262226a88e213eb66128b3445db14a7af8a6dafb815a9c4562e232b574e216fb796ee19313d71844b195e41ad82170480289a6b575c#npm:1.0.11", {\
-          "packageLocation": "./.yarn/__virtual__/update-browserslist-db-virtual-3718aa891c/0/cache/update-browserslist-db-npm-1.0.11-2c8e64258f-b98327518f.zip/node_modules/update-browserslist-db/",\
-          "packageDependencies": [\
-            ["update-browserslist-db", "virtual:f6128308c12e2b37fe427262226a88e213eb66128b3445db14a7af8a6dafb815a9c4562e232b574e216fb796ee19313d71844b195e41ad82170480289a6b575c#npm:1.0.11"],\
-            ["@types/browserslist", null],\
-            ["browserslist", "npm:4.21.9"],\
-            ["escalade", "npm:3.1.1"],\
-            ["picocolors", "npm:1.0.0"]\
+            ["browserslist", "npm:4.28.8"],\
+            ["escalade", "npm:3.2.0"],\
+            ["picocolors", "npm:1.1.1"]\
           ],\
           "packagePeers": [\
             "@types/browserslist",\
@@ -14312,7 +14282,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@webassemblyjs/wasm-parser", "npm:1.11.1"],\
             ["acorn", "npm:8.8.0"],\
             ["acorn-import-assertions", "virtual:988f1804db8fcd77cd4d4ace033087d42af60bd2c68d5ae3071a69f9d6b1f83d4740c3a0c2cb21dfa6a32cd75912876e98b63afbae9bdbdac17c48dca9b71794#npm:1.8.0"],\
-            ["browserslist", "npm:4.21.3"],\
+            ["browserslist", "npm:4.28.8"],\
             ["chrome-trace-event", "npm:1.0.3"],\
             ["enhanced-resolve", "npm:5.10.0"],\
             ["es-module-lexer", "npm:0.9.3"],\
