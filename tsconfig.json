@@ -24,7 +24,8 @@
       "assets/*": ["assets/*"],
       "styles/*": ["styles/*"],
       "components/*": ["components/*"]
-    }
+    },
+    "target": "ES2017"
   },
   "include": ["src", "src/*", ".next/types/**/*.ts"],
   "exclude": ["node_modules"]
