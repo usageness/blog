@@ -5,13 +5,10 @@ const 분당_가독_글자수 = 500;
  * @param htmlString HTML 형식의 문자열
  */
 export function removeHtmlTags(htmlString: string): string {
-  /** SSR 환경 대응 */
-  if (typeof window === 'undefined') {
-    return htmlString.replace(/<[^>]*>?/gm, '');
-  }
-
-  const doc = new DOMParser().parseFromString(htmlString, 'text/html');
-  return doc.body.textContent || '';
+  // 서버와 클라이언트의 결과가 달라지면 hydration 오류가 나므로 DOM API를 쓰지 않는다
+  return htmlString
+    .replace(/<[^>]*>?/gm, '')
+    .replace(/&(#\d+|#x[\da-f]+|[a-z]+);/gi, '_'); // HTML 엔티티는 한 글자로 센다
 }
 
 export function cleanText(text: string): string {

@@ -1,5 +1,5 @@
 'use client';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 
 import Image from 'next/image';
 
@@ -14,9 +14,16 @@ function TopButton() {
     window.scroll({ top: 0, behavior: 'smooth' });
   };
 
-  window.addEventListener('scroll', () => {
-    setIsTop(document.documentElement.scrollTop === 0);
-  });
+  useEffect(() => {
+    const updateIsTop = () => {
+      setIsTop(document.documentElement.scrollTop === 0);
+    };
+
+    updateIsTop();
+    window.addEventListener('scroll', updateIsTop, { passive: true });
+
+    return () => window.removeEventListener('scroll', updateIsTop);
+  }, []);
 
   return (
     <S.Top

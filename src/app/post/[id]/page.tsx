@@ -17,9 +17,9 @@ import PostContent from './PostContent';
 export async function generateMetadata({
   params,
 }: {
-  params: { id: string };
+  params: Promise<{ id: string }>;
 }): Promise<Metadata> {
-  const id = Number(params.id);
+  const id = Number((await params).id);
 
   const content = await import(`posts/${id}.md`)
     .then(data => {
@@ -59,9 +59,15 @@ export async function generateMetadata({
   };
 }
 
-export default async function Page({ params }: { params: { id: string } }) {
+export default async function Page({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}) {
+  const id = Number((await params).id);
+
   const { title, date, content, prevTitle, nextTitle, navigator } =
-    await usePost(Number(params.id));
+    await usePost(id);
 
   if (content.__html === undefined) {
     return <></>;
@@ -90,7 +96,7 @@ export default async function Page({ params }: { params: { id: string } }) {
       </S.Profile>
       <S.PostNavigator>
         {prevTitle ? (
-          <Link href={`/post/${Number(params.id) - 1}`}>
+          <Link href={`/post/${id - 1}`}>
             <S.PrevLink>
               <p>이전 글</p>
               <h5>{prevTitle}</h5>
@@ -100,7 +106,7 @@ export default async function Page({ params }: { params: { id: string } }) {
           <div />
         )}
         {nextTitle && (
-          <Link href={`/post/${Number(params.id) + 1}`}>
+          <Link href={`/post/${id + 1}`}>
             <S.NextLink>
               <p>다음 글</p>
               <h5>{nextTitle}</h5>
